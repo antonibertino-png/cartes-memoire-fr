@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cartes-memoire-fr"
+version = "1.0.0"
+description = "Cartes de révision en ligne de commande avec répétition espacée."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Contributeurs de Cartes Mémoire"}]
+dependencies = []
+
+[project.scripts]
+cartes-memoire = "cartes_memoire.cli:main"
+
+[tool.setuptools]
+packages = ["cartes_memoire"]
